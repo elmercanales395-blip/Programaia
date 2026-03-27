@@ -1,0 +1,7 @@
+{
+  "name": "FocusFlow AI",
+  "description": "An intelligent productivity hub featuring AI-driven task prioritization, a contextual second brain, and deep work orchestration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
